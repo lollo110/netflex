@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🎬 Netflex - Films Populaires</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="top">
+        <a href="index.html"><h1>🎬 Netflex</h1></a>
+        <input type="text" id="searchBar" placeholder="Rechercher un film" />
+      </div>
+    </header>
+
+    <main>
+      <p id="loading"></p>
+      <h1>Films Populaires</h1>
+      <div id="load" class="spinner-container"><div class="spinner"></div></div>
+      <div id="movies-grid"></div>
+
+    </main>
+    
+    <footer>
+      <p>
+        Données fournies par
+        <a href="https://www.themoviedb.org" target="_blank">TMDB</a>
+      </p>
+    </footer>
+    
+    <div id="modal" class="modal hidden">
+      <div class="modal-overlay"></div>
+      <div class="modal-content">
+        <button id="close-modal" class="close-btn">&times;</button>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
